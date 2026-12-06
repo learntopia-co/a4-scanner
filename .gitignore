@@ -7,3 +7,4 @@ e2e/out
 
 # E2E generated fixtures
 e2e/fixtures/
+e2e/out-live
