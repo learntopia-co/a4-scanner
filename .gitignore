@@ -1,0 +1,9 @@
+node_modules
+dist
+dist-ssr
+e2e/out
+*.local
+.DS_Store
+
+# E2E generated fixtures
+e2e/fixtures/

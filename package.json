@@ -1,0 +1,26 @@
+{
+  "name": "a4-scanner",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "A4 서류만 반듯하게 찍어 여러 장 PDF로 저장·공유하는 브라우저 스캐너",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "jspdf": "^2.5.2",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "playwright": "^1.65.1",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.11"
+  }
+}
